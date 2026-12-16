@@ -1,0 +1,20 @@
+========================================
+           RESTORAN STARFALL
+            STRUK PEMBAYARAN
+========================================
+No. Transaksi : 0002
+Waktu         : 16-12-2026 19:17:47
+Meja          : 8
+----------------------------------------
+Menu             Qty    Harga   Subtotal
+----------------------------------------
+Ayam Bakar         7    25000     175000
+----------------------------------------
+Subtotal                        Rp175000
+Diskon                           Rp17500
+Pajak 10%                        Rp15750
+TOTAL                           Rp173250
+Tunai                           Rp200000
+Kembalian                        Rp26750
+========================================
+    Terima kasih atas kunjungan Anda

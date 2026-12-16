@@ -1,0 +1,2 @@
+No 0001 | 14-12-2026 11:28:24 | Meja 4 | Subtotal 95000 | Diskon 0 | Pajak 9500 | Total 104500 | Bayar 110000 | Kembali 5500
+No 0002 | 16-12-2026 19:17:47 | Meja 8 | Subtotal 175000 | Diskon 17500 | Pajak 15750 | Total 173250 | Bayar 200000 | Kembali 26750

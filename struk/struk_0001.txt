@@ -1,0 +1,21 @@
+========================================
+           RESTORAN NUSANTARA
+            STRUK PEMBAYARAN
+========================================
+No. Transaksi : 0001
+Waktu         : 14-12-2026 11:28:24
+Meja          : 4
+----------------------------------------
+Menu             Qty    Harga   Subtotal
+----------------------------------------
+Nasi Goreng        4    20000      80000
+Mie Ayam           1    15000      15000
+----------------------------------------
+Subtotal                         Rp95000
+Diskon                               Rp0
+Pajak 10%                         Rp9500
+TOTAL                           Rp104500
+Tunai                           Rp110000
+Kembalian                         Rp5500
+========================================
+    Terima kasih atas kunjungan Anda
